@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>op harshit — Top 15 Games</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-deep: #0a0e17;
+            --bg-panel: #131a2b;
+            --purple: #7c4dff;
+            --cyan: #00e5ff;
+            --gold: #ffb648;
+            --pink: #ff3d81;
+            --text-soft: #b8c0d9;
+        }
+
+        body {
+            background: var(--bg-deep);
+            background-image:
+                radial-gradient(circle at 15% 10%, rgba(124, 77, 255, 0.15), transparent 40%),
+                radial-gradient(circle at 85% 30%, rgba(0, 229, 255, 0.12), transparent 40%),
+                radial-gradient(circle at 50% 90%, rgba(255, 61, 129, 0.1), transparent 45%);
+            color: var(--text-soft);
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 60px;
+            position: relative;
+        }
+
+        .eyebrow {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 12px;
+            letter-spacing: 6px;
+            color: var(--cyan);
+            margin-bottom: 18px;
+            text-transform: uppercase;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-size: 46px;
+            background: linear-gradient(90deg, var(--purple), var(--cyan) 50%, var(--pink));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            margin-top: 18px;
+            color: var(--text-soft);
+            font-size: 16px;
+            font-weight: 300;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .divider {
+            width: 120px;
+            height: 3px;
+            margin: 30px auto 0;
+            background: linear-gradient(90deg, var(--purple), var(--cyan), var(--pink));
+            border-radius: 3px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 50px 24px 80px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+        }
+
+        .card {
+            background: linear-gradient(160deg, var(--bg-panel), #0e1421);
+            border: 1px solid rgba(124, 77, 255, 0.25);
+            border-radius: 16px;
+            padding: 26px 24px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--cyan);
+            box-shadow: 0 12px 30px rgba(0, 229, 255, 0.12), 0 0 0 1px rgba(0, 229, 255, 0.1);
+        }
+
+        .card-top {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .num {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--bg-deep);
+            background: linear-gradient(135deg, var(--gold), var(--pink));
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .card h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--cyan);
+            background: rgba(68, 0, 255, 0.648);
+            border: 1px solid rgba(123, 255, 0, 0.801);
+            padding: 3px 10px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            font-size: 14px;
+            font-weight: 300;
+            color: var(--text-soft);
+        }
+
+        footer {
+            text-align: center;
+            padding: 36px 20px;
+            color: #49d252;
+            font-size: 13px;
+            border-top: 1px solid rgba(206, 64, 128, 0.15);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="eyebrow">⚡ Level Up Your Knowledge</div>
+        <h1>op harshit</h1>
+        <p>Duniya ke 15 sabse popular aur legendary video games ki poori jaankari — ek jagah par.</p>
+        <div class="divider"></div>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">01</div>
+                <h2>Minecraft</h2>
+            </div>
+            <span class="tag">Sandbox</span>
+            <p>Minecraft ek sandbox game hai jisme players blocks se apni duniya bana sakte hain. Ismein survival aur
+                creative mode hote hain jaha aap resources jama karke shelter, mansion ya poore shehar bana sakte ho.
+                Iske alawa monsters se ladna, mining karna aur farming bhi ek bada hissa hai. Yeh game apni azaadi aur
+                creativity ke liye duniya bhar mein pasand kiya jata hai, aur bachchon se lekar adults tak sabko pasand
+                aata hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">02</div>
+                <h2>Fortnite</h2>
+            </div>
+            <span class="tag">Battle Royale</span>
+            <p>Fortnite ek battle royale game hai jisme 100 players ek island par utarte hain aur last player ya team
+                bachne tak fight karte hain. Ismein building mechanic khaas hai, jisse players walls aur towers bana kar
+                khud ko bacha sakte hain. Colorful graphics, seasonal events aur crossover skins iski pehchan hain. Yeh
+                game free-to-play hai aur cosmetic items bech kar paise kamata hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">03</div>
+                <h2>GTA V</h2>
+            </div>
+            <span class="tag">Open World</span>
+            <p>Grand Theft Auto V ek open-world action game hai jisme players Los Santos naam ke shehar mein ghoom kar
+                missions complete karte hain. Story mein teen alag characters hote hain jinke beech switch kiya ja sakta
+                hai. Ismein cars chalana, heist karna aur shehar explore karna maza deta hai. Iska online mode GTA
+                Online bhi bahut popular hai jaha players saath mil kar khelte hain.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">04</div>
+                <h2>PUBG</h2>
+            </div>
+            <span class="tag">Battle Royale</span>
+            <p>PUBG yaani PlayerUnknown's Battlegrounds ek aur battle royale game hai jisme players plane se jump karke
+                ek bade map par utarte hain. Weapons dhundhna, safe zone mein rehna aur dusre players ko haraana hi goal
+                hota hai. Realistic graphics aur tactical gameplay iski khaasiyat hai. Mobile version ke through yeh
+                India mein bhi bahut mashhoor hua tha.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">05</div>
+                <h2>Free Fire</h2>
+            </div>
+            <span class="tag">Mobile Shooter</span>
+            <p>Free Fire ek lightweight battle royale mobile game hai jo kam storage aur kamzor phones par bhi achhe se
+                chalta hai. Match sirf 10 minute ka hota hai jisme 50 players ek island par land hote hain. Characters
+                ki special abilities gameplay ko unique banati hain. Yeh game khaaskar India aur South Asia mein bahut
+                popular raha hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">06</div>
+                <h2>Call of Duty</h2>
+            </div>
+            <span class="tag">FPS Shooter</span>
+            <p>Call of Duty ek first-person shooter game series hai jisme war-based missions, multiplayer matches aur
+                zombie modes shamil hain. Ismein realistic weapons aur fast-paced gameplay hoti hai. Warzone jaisa
+                battle royale version bhi is series ka hissa hai. Yeh franchise console aur PC dono par bahut successful
+                raha hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">07</div>
+                <h2>Among Us</h2>
+            </div>
+            <span class="tag">Social Deduction</span>
+            <p>Among Us ek social deduction game hai jisme players crewmates aur impostors mein baante jate hain.
+                Crewmates ko tasks complete karne hote hain jabki impostor sabko chup-chup kar maarta hai bina pakde
+                jaye. Discussion aur voting rounds mein players ek dusre par shak karte hain. Simple graphics ke
+                bawajood iska gameplay bahut engaging aur mazedaar hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">08</div>
+                <h2>Chess</h2>
+            </div>
+            <span class="tag">Strategy</span>
+            <p>Chess ek classic strategy board game hai jo sadiyon se khela ja raha hai. Do players 16-16 pieces ke
+                saath khelte hain jisme goal opponent ke king ko checkmate karna hota hai. Yeh game dimaag tez karta hai
+                aur planning, patience sikhata hai. Aaj online platforms ki wajah se yeh game phir se bahut popular ho
+                gaya hai, khaaskar young players ke beech.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">09</div>
+                <h2>Candy Crush</h2>
+            </div>
+            <span class="tag">Puzzle</span>
+            <p>Candy Crush ek match-3 puzzle game hai jisme players same rang ki candies ko match karke levels clear
+                karte hain. Har level mein alag challenge hota hai jaise limited moves ya jelly clear karna. Colorful
+                design aur simple gameplay ki wajah se yeh sabhi age groups mein popular hai. Yeh casual gaming ka ek
+                best example hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">10</div>
+                <h2>Valorant</h2>
+            </div>
+            <span class="tag">Tactical FPS</span>
+            <p>Valorant ek tactical first-person shooter game hai jisme 5v5 teams alag-alag agents ke special abilities
+                use karke match jeetne ki koshish karti hain. Precise gunplay aur strategy ka combination isse
+                competitive gaming ke liye khaas banata hai. Esports scene mein yeh game bahut fast grow kiya hai. PC
+                par free-to-play available hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">11</div>
+                <h2>Clash of Clans</h2>
+            </div>
+            <span class="tag">Strategy</span>
+            <p>Clash of Clans ek strategy-based mobile game hai jisme players apna village banate hain aur usse upgrade
+                karte hain. Troops train karke dusre players ke villages par attack kiya jata hai resources lootne ke
+                liye. Clan bana kar dusre players ke saath milkar Clan Wars bhi khele ja sakte hain. Yeh game strategy
+                aur patience dono maangta hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">12</div>
+                <h2>Zelda</h2>
+            </div>
+            <span class="tag">Adventure</span>
+            <p>The Legend of Zelda ek adventure-action game series hai jisme hero Link duniya ko bachane ke liye puzzles
+                solve karta hai aur dushmano se ladta hai. Breath of the Wild jaisa open-world part exploration ke liye
+                jaana jata hai. Story, puzzles aur beautiful world design iski khaas pehchan hai. Nintendo console par
+                yeh series bahut successful rahi hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">13</div>
+                <h2>EA Sports FC</h2>
+            </div>
+            <span class="tag">Sports</span>
+            <p>FIFA, jo ab EA Sports FC ke naam se jaana jata hai, ek football simulation game hai jisme real clubs aur
+                players ke saath match khele ja sakte hain. Career mode, Ultimate Team aur online multiplayer options
+                isme shamil hain. Realistic graphics aur gameplay football fans ko bahut pasand aata hai. Har saal iska
+                naya version release hota hai.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">14</div>
+                <h2>Roblox</h2>
+            </div>
+            <span class="tag">Platform</span>
+            <p>Roblox ek platform hai jaha users khud ke games bana sakte hain aur dusro ke bhi khel sakte hain. Ismein
+                lakhon alag-alag mini-games available hain jaise obby, roleplay aur simulators. Creativity aur coding
+                sikhne ke liye yeh platform bachchon mein bahut popular hai. Iska apna currency Robux bhi hai jisse
+                items khareede ja sakte hain.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <div class="num">15</div>
+                <h2>Subway Surfers</h2>
+            </div>
+            <span class="tag">Endless Runner</span>
+            <p>Subway Surfers ek endless runner mobile game hai jisme player train tracks par daudte hue obstacles se
+                bachta hai. Coins collect karke characters aur boards unlock kiye ja sakte hain. Simple controls aur
+                colorful world isse har age ke liye enjoyable banate hain. Yeh sabse zyada download hone wale mobile
+                games mein se ek raha hai.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        harshit emperor © 2026 — Made with indian chhora<>
+    </footer>
+
+</body>
+
+</html>
